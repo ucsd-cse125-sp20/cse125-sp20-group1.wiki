@@ -1,0 +1,1 @@
+https://cse125.ucsd.edu/2020/cse125g1/blog/index.php/2020/04/06/proj-spec/
